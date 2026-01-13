@@ -1,0 +1,3 @@
+"https://www.youtube.com/embed/1FwHtSP-mEQ?si=vEqaJI3y2MMnb7XX" 첫번째 비디오 링크
+"https://www.youtube.com/embed/FQBCTTA0aC8?si=FdL88Uh4UnhVb41A"  두번째 비디오 링크
+"/static/front/downzip/logo/Brand_logo_Takefit.zip" download="" 브랜드 로고 다운로드링크
